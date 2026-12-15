@@ -1,0 +1,2 @@
+hero.jpg portada | dh.jpg DH | enduro.jpg Enduro | mtb.jpg MTB | about.jpg Quien somos
+Para cambiar una foto, sustituye el archivo conservando el nombre.

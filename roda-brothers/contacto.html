@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="gl" data-lang="gl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto · RODA BROTHERS</title>
+<meta name="description" content="RODA BROTHERS: organización de eventos de MTB, DH e Enduro en Galicia.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="index.html">RODA<b>BROTHERS</b></a>
+  <button class="burger" aria-label="Menú">☰</button>
+  <nav class="nav">
+    <a href="index.html" ><span class="gl">Inicio</span><span class="es">Inicio</span></a>
+    <a href="quen-somos.html" ><span class="gl">Quen somos?</span><span class="es">¿Quiénes somos?</span></a>
+    <a href="servizos.html" ><span class="gl">Servizos</span><span class="es">Servicios</span></a>
+    <a href="contacto.html" class="on"><span class="gl">Contacto</span><span class="es">Contacto</span></a>
+    <div class="lang" aria-label="Idioma / Idioma"><button data-l="gl" class="on">GL</button><button data-l="es">ES</button></div>
+  </nav>
+</div></header>
+<main>
+<section class="sub-hero"><div class="wrap"><h1>Contacto</h1></div></section>
+<section><div class="wrap split" style="align-items:start">
+  <div>
+    <h2><span class="gl">Falemos</span><span class="es">Hablemos</span></h2>
+    <p><span class="gl">Inscricións, patrocinios ou calquera dúbida: escríbenos.</span><span class="es">Inscripciones, patrocinios o cualquier duda: escríbenos.</span></p>
+    <p><b>Email:</b> info@rodabrothers.example<br><b><span class="gl">Teléfono</span><span class="es">Teléfono</span>:</b> +34 600 000 000<br><b>Galicia</b></p>
+  </div>
+  <form action="mailto:info@rodabrothers.example" method="post" enctype="text/plain">
+    <div><label for="n"><span class="gl">Nome</span><span class="es">Nombre</span></label><input id="n" name="nome" required></div>
+    <div><label for="e">Email</label><input id="e" name="email" type="email" required></div>
+    <div><label for="a"><span class="gl">Asunto</span><span class="es">Asunto</span></label>
+      <select id="a" name="asunto"><option>Inscrición / Inscripción</option><option>Patrocinio</option><option>Merchandising</option><option>Outro / Otro</option></select></div>
+    <div><label for="m"><span class="gl">Mensaxe</span><span class="es">Mensaje</span></label><textarea id="m" name="mensaxe" rows="5" required></textarea></div>
+    <button class="btn" type="submit"><span class="gl">Enviar</span><span class="es">Enviar</span></button>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="grid">
+    <div><h3>RODA BROTHERS</h3><p><span class="gl">Eventos de MTB, DH e Enduro. Feitos por ciclistas, para ciclistas.</span><span class="es">Eventos de MTB, DH y Enduro. Hechos por ciclistas, para ciclistas.</span></p></div>
+    <div><h3><span class="gl">Navegación</span><span class="es">Navegación</span></h3><p><a href="servizos.html"><span class="gl">Servizos</span><span class="es">Servicios</span></a><br><a href="contacto.html">Contacto</a></p></div>
+    <div><h3>Contacto</h3><p>info@rodabrothers.example<br>+34 600 000 000<br>Galicia</p></div>
+  </div>
+  <p>© 2026 RODA BROTHERS. <span class="gl">Todos os dereitos reservados.</span><span class="es">Todos los derechos reservados.</span></p>
+</div></footer>
+<script src="js/app.js"></script>
+</body></html>
